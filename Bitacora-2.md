@@ -10,7 +10,7 @@ La clase se centro en abordar el segundo reto comunicarse con el duckiebot.
 
 La sesión comenzó con una revisión de los temas principales de la clase para luego dar paso a una breve presentación sobre los riesgos y beneficios con respecto a la IA en la salud.
  
-Luego de la presentación comenzó el proceso de conexión del computador al duckiebot. El proceso presento varios inconvenientes dado a que nuestro computador tenía Windows en vez de Linux y varias veces teníamos que reiniciar el proceso ya que se desconectaba varias veces, pero a pesar de estos inconvenientes logramos conectar exitosamente la terminal con el duckiebot. 
+Posteriormente, se abordó la conexión del computador con el duckiebot. Sin embargo, surgieron contratiempos, ya que la computadora utilizada operaba con Windows en lugar de Linux, lo que ocasionó repetidas interrupciones y reinicios en el proceso de conexión. A pesar de estos obstáculos, el grupo logró exitosamente vincular la terminal con el duckiebot. 
 
 Los conceptos introducidos en esta sesión permitieron a los estudiantes adquirir nociones básicas acerca de la conexión y el uso de ros para futuras capacitaciones. 
 
