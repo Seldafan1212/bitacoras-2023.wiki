@@ -4,7 +4,7 @@
  
 ### Autor: Sebastián Silva 
 
-### Tema: Introducción al Curso y Armado del Robot
+### Tema: Comunicarse con el duckiebot
 
 La clase se centró en abordar el segundo desafío de comunicarse con el duckiebot. 
 
