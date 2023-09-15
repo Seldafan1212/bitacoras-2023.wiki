@@ -10,8 +10,8 @@ Esta clase se centro en abordar el cuarto reto: implementar un sistema de segmen
 
 Después de la noticia sobre el arriendo de robots industriales, comenzó el proceso de implementación de código para el reconocimiento de patos.
 
- Al momento de comenzar el desafío, se tuvieron problemas para ingresar a GitHub y poder enlazarlo con el Bot. Después de solucionar dicho problema, lograron acceder al template y comenzaron a probar diferentes parámetros de colores para que el programa pudiera detectar el color amarillo de los patitos. Después de varios intentos (con varios errores de sintaxis en general), lograron que el código se ejecutara. Sin embargo, al momento de ejecutarse, marcaba zonas que no eran el pato y parecía que el sensor era muy sensible. Esto es algo que intentarán corregir en futuras clases, ya que será necesario calibrar mejor los colores que detecta.
+Al iniciar el desafío, se presentaron dificultades para ingresar a GitHub y conectarlo con el Bot. Después de resolver este problema, se logró acceder al template y comenzaron a experimentar con diferentes parámetros de colores para que el programa pudiera detectar el color amarillo de los patitos. Tras varios intentos (que incluyeron varios errores de sintaxis en general), finalmente se consiguió que el código se ejecutara. Sin embargo, durante la ejecución, se detectaron zonas que no eran el pato, lo que sugiere que el sensor era demasiado sensible. Este es un asunto que se planea abordar en futuras clases, ya que será necesario calibrar de manera más precisa los colores que el programa es capaz de detectar.
 
-En esta clase, les resultó más fácil conectarse al Bot y modificar el código para el desafío.
+En esta clase, la conexión al Bot resultó más sencilla y permitió realizar modificaciones en el código destinadas al desafío. Ademas de una buena atención por parte del equipo técnico de Duckietown. 
 
 # 
