@@ -1,13 +1,16 @@
+### Duckietown - Bitácora Semanal 5
+
+### Fecha: 20 de septiembre
+ 
+### Autor: Sebastián Silva 
+
 ### Tema: Introducción a la visión computacional  
 
-Esta clase se centró en abordar el cuarto reto: implementar un sistema de segmentación por color que permitiera detectar un pato.
+Esta clase se centró en abordar el cuarto reto: Estimar la distancia del robot a un objeto, mejorar el sensor para que reconozca dos o mas objetos y calibrar la cámara.   
 
-Después de la noticia sobre el arriendo de robots industriales, comenzó el proceso de implementación de código para el reconocimiento de patos.
+Después de la noticia sobre el uso de I.A. en la guerra, comenzamos terminando el código de la clase pasada (reconocimiento de patos). 
 
-Al inicio del desafío, se presentaron dificultades para acceder a GitHub y conectarlo con el Bot. Después de resolver este problema, se logró acceder al template, y se comenzó a experimentar con diferentes parámetros de colores para que el programa pudiera detectar el color amarillo de los patitos. Tras varios intentos (que incluyeron varios errores de sintaxis en general), finalmente se consiguió que el código se ejecutara. Sin embargo, durante la ejecución, se detectaron zonas que no eran el pato, lo que sugiere que el sensor era demasiado sensible. Este es un asunto que se planea abordar en futuras clases, ya que será necesario calibrar de manera más precisa los colores que el programa es capaz de detectar.
+En un principio, implementamos la máscara que se nos indico durante la clase previa para ver que elementos registraba la cámara del Duckiebot. Luego de realizar algunos ajustes en los colores que el sensor registraba, logramos que reconociera a los patitos. Luego pasamos al primer desafío de la semana y logramos implementar con relativa facilidad el código para que reconociera la distancia de un pato. Sin embargo para cuando empezamos a implementar el código para detectar dos o mas objetos nos quedamos sin tiempo y la clase termino. 
 
-En esta clase, la conexión al Bot resultó más sencilla y permitió realizar modificaciones en el código destinadas al desafío.
-
-Además de una buena atención por parte del equipo técnico de Duckietown. 
-
+A pesar de no haber cumplido el desafío semanal en esta clase, logramos familiarizamos mas con el uso de la cámara con el robot. Un tema que nos resulto bastante complicado la semana pasada. Además, el haber implementado la mascara para ver que filtraba el sensor nos resulto de gran ayuda.
 # 
