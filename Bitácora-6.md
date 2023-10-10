@@ -1,16 +1,15 @@
-### Duckietown - Bitácora Semanal 6
 
-### Fecha: 27 de septiembre
+### Duckietown - Bitácora Semanal 7
+
+### Fecha: 4 de Octubre
  
 ### Autor: Sebastián Silva 
 
-### Tema: Niveles de autonomía 
+### Tema: Machine Learning 
 
-En esta clase, nos enfocamos en abordar el sexto desafío, que implicaba en hacer un freno de emergencia en caso de detectar un pato en el camino del duckiebot. 
+Bitácora de la Clase - Fecha: 10 de octubre de 2023
 
-En un principio, nos enfocamos en la creación de tópicos para conectar la cámara del Duckiebot con el código que controla su movimiento. Experimentamos algunas complicaciones durante este proceso, ya que el código falló en varias ocasiones, lo que nos impidió completarlo por completo. Sin embargo, logramos avanzar en su desarrollo, aunque no llegamos a finalizarlo en su totalidad.
-
-En esta clase, adquirimos un conocimiento más profundo sobre el uso de tópicos y cómo implementar un sistema de autonomía paralela de nivel 3. Este nuevo aprendizaje nos permitió abordar con mayor confianza los desafíos relacionados con la interacción entre la cámara y el control del Duckiebot.
-
-A pesar de no haber cumplido el desafío semanal en esta clase, logramos familiarizamos mas con el uso de topicos.
+Hoy, nuestra clase se centró en la adquisición de conceptos básicos de Machine Learning, lo que nos permitirá comprender mejor el campo y estar preparados para aplicar este conocimiento en nuestros proyectos. Fue una sesión introductoria esencial para establecer una base sólida en caso de que nuestros proyectos requieran de este enfoque más adelante. Aprendimos sobre algoritmos de aprendizaje automático, tipos de datos, entrenamiento y evaluación de modelos, entre otros conceptos fundamentales.
+Después de esta cátedra de Machine Learning, se procedió a la presentación de los proyectos que serán el núcleo de nuestro trabajo durante el resto del semestre. 
+En resumen, la clase de hoy marcó el comienzo de una nueva etapa en nuestro curso, donde hemos adquirido conceptos básicos de Machine Learning y estamos listos para aplicarlos en emocionantes proyectos. Estamos ansiosos por el desafío que representa el resto del semestre y entusiasmados por las oportunidades de aprendizaje que se presentan.
 # 
